@@ -9,6 +9,14 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class SolicitudEvent {
 
+    // Metadatos del evento
+    private String eventId;
+    private String eventType;
+    private String correlationId;
+    private String source;
+    private Integer version;
+
+    // Datos del trámite
     private Long id;
     private String tipo;
     private String comunaId;

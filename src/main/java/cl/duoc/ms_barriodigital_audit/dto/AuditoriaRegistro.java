@@ -17,4 +17,6 @@ public class AuditoriaRegistro {
     private String direccion;
     private String fechaEvento;     // cuándo ocurrió (según requests)
     private String fechaAuditoria;  // cuándo lo registró audit
+    private String eventId;         // evento de requests que originó este registro
+    private String correlationId;   // misma operación de punta a punta
 }
